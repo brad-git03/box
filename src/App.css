@@ -1,0 +1,25 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding-top: 50px;
+  min-height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.header {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.box {
+  background-color: #FFC0CB; /* Pink */
+  width: 200px;
+  height: 200px;
+  border: 3px solid black; /* Matches the screenshot's distinct border */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
